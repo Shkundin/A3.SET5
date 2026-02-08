@@ -1,3 +1,0 @@
-/mnt/data/set5_a3_hll_repo/build2/CMakeFiles/hll.dir
-/mnt/data/set5_a3_hll_repo/build2/CMakeFiles/edit_cache.dir
-/mnt/data/set5_a3_hll_repo/build2/CMakeFiles/rebuild_cache.dir
